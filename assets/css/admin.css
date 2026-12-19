@@ -1,0 +1,22 @@
+/* Logix Portfolio – admin */
+.lxp-admin-head { display:flex; align-items:baseline; gap:14px; margin:10px 0 18px; }
+.lxp-admin-head h1 { margin:0; }
+.lxp-admin-head p { margin:0; color:#777; }
+.lxp-grid-admin { display:grid; grid-template-columns:minmax(0,1fr) 380px; gap:22px; align-items:start; }
+@media (max-width:1200px){ .lxp-grid-admin { grid-template-columns:1fr; } }
+.lxp-card { background:#fff; border:1px solid #dcdcde; border-radius:8px; padding:8px 24px 18px; margin-bottom:22px; }
+.lxp-card h2 { font-size:15px; margin:22px 0 12px; padding-bottom:8px; border-bottom:1px solid #f0f0f1; }
+.lxp-row { display:grid; grid-template-columns:repeat(auto-fill,minmax(220px,1fr)); gap:14px 22px; }
+.lxp-field label { display:block; font-weight:600; margin-bottom:6px; font-size:13px; }
+.lxp-field input[type=text], .lxp-field input[type=number], .lxp-field select { width:100%; max-width:100%; }
+.lxp-font-custom { margin-top:6px; display:none; }
+.lxp-font-custom.is-visible { display:block; }
+.lxp-checks { display:flex; flex-wrap:wrap; gap:10px 24px; margin-top:16px; }
+.lxp-code { display:block; margin:6px 0; padding:8px 10px; background:#f6f7f7; border-radius:4px; font-size:12px; user-select:all; }
+.lxp-meta-help { color:#646970; margin-top:4px; }
+.lxp-meta-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(220px,1fr)); gap:4px 18px; }
+.lxp-meta label { display:block; font-weight:600; margin-bottom:4px; }
+.lxp-meta input[type=text], .lxp-meta input[type=url] { width:100%; }
+.lxp-media-field { margin-top:10px; }
+.lxp-media-field > label { display:block; font-weight:600; margin-bottom:8px; }
+.lxp-media-preview img { max-width:220px; max-height:160px; object-fit:cover; object-position:top; border:1px solid #dcdcde; border-radius:4px; display:block; margin-bottom:8px; }
